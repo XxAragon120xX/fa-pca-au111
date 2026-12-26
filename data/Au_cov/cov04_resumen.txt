@@ -1,0 +1,21 @@
+== cov04 (4 x FA3, 17896 frames, 178.9 ns)
+cobertura: 0.116 moleculas/nm^2 (area del slab 34.6 nm^2)
+ultimo tramo: t >= 79 ns (10001 frames)
+criterio: molecula adsorbida si algun atomo pesado esta a < 4.0 A del oro en >= 50 % del ultimo tramo
+
+moleculas adsorbidas: 2 de 4 (50 %)   ->  0.058 moleculas/nm^2 efectivas
+
+                                   adsorbidas        en solucion         todas
+  altura pterina (A)             2.88 +- 0.13     10.61 +- 0.07    6.74 +- 3.87
+  angulo pterina (grados)        3.39 +- 1.93      3.46 +- 1.95    3.43 +- 1.94
+  altura minima ligando (A)      2.61 +- 0.08     10.38 +- 0.10    6.49 +- 3.89
+
+fraccion de frames-molecula con la pterina a >= 15 A:
+  adsorbidas: 0.00 %   |  todas: 0.00 %
+
+por molecula (ultimo tramo):
+  mol   h_pterina (A)   angulo (grados)   h_min (A)   frames ads. (%)   clase
+    1       2.95               4          2.62           100.0   adsorbida
+    2      10.60               4         10.35             0.0   en solucion
+    3      10.62               3         10.41             0.0   en solucion
+    4       2.81               3          2.60           100.0   adsorbida

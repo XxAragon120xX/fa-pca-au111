@@ -1,0 +1,37 @@
+Convergencia de DeltaE_int (punto 1 del informe de revision)
+===========================================================
+Responde a: las Tablas S1-S2 probaron convergencia de ENERGIA TOTAL POR ATOMO,
+no de la energia de interaccion, que es la cantidad que reporta el paper.
+Ademas la entrada de PCA daba 3.26 meV/atomo a 60 Ry (en el limite del criterio)
+y la separacion F-B / V-Z-COOH es de solo 47 meV.
+
+Que hay aqui
+------------
+3 configuraciones x 2 ajustes x 3 sistemas = 18 single-points.
+  A = complejo    B = slab congelado    C = molecula congelada
+  DeltaE = E(A) - E(B) - E(C)      (identico a produccion)
+
+  e70 -> ecutwfc 70 / ecutrho 700, malla 4x4x1   (prueba el cutoff)
+  k6  -> ecutwfc 60 / ecutrho 600, malla 6x6x1   (prueba la malla k)
+
+Las geometrias son EXACTAMENTE las de produccion. No hay relajacion.
+
+Como usarlo
+-----------
+1. Copiar al cluster:
+     scp -r convergencia usuario@helvetios.ccad.unc.edu.ar:~/Au/
+2. Comprobar que ~/Au/pseudo existe (run_conv.sh hace el enlace solo).
+3. Lanzar las 6:
+     cd ~/Au/convergencia && bash lanzar_todo.sh
+4. Cuando terminen:
+     python3 extraer.py
+
+run_conv.sh salta las etapas que ya tengan 'JOB DONE', asi que se puede
+relanzar sin perder trabajo si se agota el tiempo.
+
+Que se espera
+-------------
+Que DeltaE se mueva pocos meV y que la separacion F-B / V-Z-COOH siga
+siendo negativa en los tres ajustes. Si se mantiene, la degeneracion de
+los dos minimos de PCA queda defendida y va una tabla nueva al SI.
+Si cambia de signo, hay que reescribir esa parte de 3.1.

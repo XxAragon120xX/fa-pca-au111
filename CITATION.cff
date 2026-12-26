@@ -5,6 +5,9 @@ title: >-
   Recognition"
 message: If you use this dataset, please cite it using these metadata.
 type: dataset
+version: 1.2.0
+date-released: '2026-12-25'
+repository-code: 'https://github.com/XxAragon120xX/fa-pca-au111'
 authors:
   - given-names: Daniel
     family-names: Aragón Giraldo

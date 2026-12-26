@@ -1,0 +1,33 @@
+== cov16 (16 x FA3, 20001 frames, 200.0 ns)
+cobertura: 0.463 moleculas/nm^2 (area del slab 34.6 nm^2)
+ultimo tramo: t >= 100 ns (10001 frames)
+criterio: molecula adsorbida si algun atomo pesado esta a < 4.0 A del oro en >= 50 % del ultimo tramo
+
+moleculas adsorbidas: 9 de 16 (56 %)   ->  0.260 moleculas/nm^2 efectivas
+
+                                   adsorbidas        en solucion         todas
+  altura pterina (A)             3.28 +- 0.99     14.72 +- 5.09    8.29 +- 6.64
+  angulo pterina (grados)        4.26 +- 3.94    44.40 +- 26.91  21.82 +- 26.88
+  altura minima ligando (A)      2.64 +- 0.12     11.11 +- 4.10    6.35 +- 5.00
+
+fraccion de frames-molecula con la pterina a >= 15 A:
+  adsorbidas: 0.00 %   |  todas: 26.54 %
+
+por molecula (ultimo tramo):
+  mol   h_pterina (A)   angulo (grados)   h_min (A)   frames ads. (%)   clase
+    1       2.86               3          2.59           100.0   adsorbida
+    2       2.95               4          2.77           100.0   adsorbida
+    3       6.08              13          2.68           100.0   adsorbida
+    4       9.25              17          6.79             0.0   en solucion
+    5      15.48              53         13.34             0.0   en solucion
+    6      20.65              64         11.44             0.0   en solucion
+    7       3.09               3          2.61           100.0   adsorbida
+    8       2.93               3          2.50           100.0   adsorbida
+    9      18.50              50         16.79             0.0   en solucion
+   10       2.90               3          2.65           100.0   adsorbida
+   11      17.36              61         15.20             0.0   en solucion
+   12       6.20              10          5.18             0.0   en solucion
+   13       2.99               4          2.71           100.0   adsorbida
+   14       2.88               3          2.52           100.0   adsorbida
+   15      15.60              57          9.00             0.0   en solucion
+   16       2.86               2          2.73           100.0   adsorbida

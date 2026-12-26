@@ -24,10 +24,12 @@ in once it adsorbs on gold.*
 | Folder | Content |
 | --- | --- |
 | `DFT/` | Quantum ESPRESSO inputs at the optimized geometry for each adsorption configuration. One directory per configuration, with the three single-point calculations used for the frozen-fragment adsorption energy: `A` (complex), `B` (slab) and `C` (ligand). The four FA directories from the first series use the older names `*_SCF.in`, `Slab.in` and `Mol.in` for the same three calculations. |
+| `DFT/convergence/` | Convergence of the frozen-fragment interaction energy with respect to the plane-wave cutoff (`e70/`, 70/700 Ry) and to the Brillouin-zone sampling (`k6/`, 6×6×1), for the three configurations of Table S13. Same `A`/`B`/`C` layout as above, with the submission script and log of each cell and the `extraer.py` script that builds the table. |
 | `TDDFT/` | ORCA inputs and Cartesian coordinates of the seven excited-state models: PCA free, adsorbed and with the Au₁₆ cluster, in the neutral and dianionic forms, plus the bare cluster. |
 | `docking/` | Docked poses of PCA and the robustness runs of FA (`robustez_FA.csv`) and PCA (`robustez_PCA.csv`) over eight receptor chains and six random seeds. |
-| `MD/` | Final configurations of the Au(111) trajectories at 200 ns and the GROMACS parameter files (`mdp/`) for minimization, NVT, NPT and production, for both the receptor and the surface systems. |
+| `MD/` | Final configurations of the Au(111) trajectories at 200 ns and the GROMACS parameter files (`mdp/`) for minimization, NVT, NPT and production, for the receptor, the single-ligand surface systems (`mdp/Au111/`) and the three coverage systems (`mdp/Au111_cov/`), which differ in the barostat coupling time. |
 | `data/Au_MD/` | Per-frame time series of the nine Au(111) trajectories: height of each ligand fragment above the nearest gold face and the tilt angle of the pterin ring. |
+| `data/Au_cov/` | Surface-coverage series of Section S11: for each of the 4-, 8- and 16-ligand systems, the per-frame time series (`*_serie.csv`), the per-molecule averages over the last 100 ns (`*_por_molecula.csv`) and the summary produced by `scripts/analisis_cov.py` (`*_resumen.txt`). |
 | `data/FRa_PCA/` | Per-frame time series of the six FRα–PCA trajectories. |
 | `exp/` | Emission spectra of the free ligands and of the gold conjugates at pH 10, measured by Blach et al. and used for the quenching reported in Section 3.3. |
 | `scripts/` | Analysis and set-up scripts: the DFT pipeline, the post-processing of densities and charges, the docking protocol and the trajectory analysis. |
@@ -48,6 +50,21 @@ subtracting as above reproduces the corresponding row of Table 1.
 
 The dispersion term of Table S3 is read from the `DFT-D3 Dispersion` line of each output and
 combined in the same way.
+
+## Surface coverage
+
+`data/Au_cov/` holds the coverage series of Section S11: 4, 8 and 16 FA³⁻ molecules on the same
+slab, all started in the water layer and run for 178.9, 180.0 and 200.0 ns. `scripts/build_cov.sh`
+builds the three systems from the single-ligand preparation, using `scripts/place_n.py` to place the
+ligands without overlap and `scripts/topo_n.py` to write the topology.
+
+`scripts/analisis_cov.py` produces the three files of each system. It classifies every molecule
+separately and reports the adsorbed and the non-adsorbed populations apart, a molecule counting as
+adsorbed when at least one heavy atom lies within 4.0 Å of the nearest gold face in at least half of
+the last 100 ns. The thresholds are the constants `H_ADS`, `H_RECOG` and `F_ADS` at the top of the
+script, so Table S14 can be rebuilt under a different criterion by changing them and re-running.
+Applying the same script to the single-molecule trajectories `fa3_sol1/2/3` reproduces the N = 1 row
+of that table, so every point of the series is measured the same way.
 
 ## Software
 

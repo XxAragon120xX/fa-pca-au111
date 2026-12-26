@@ -1,0 +1,37 @@
+[2026-11-18_01:03:14] lanzando A
+[2026-11-18_01:10:51] ERROR: A no termino. Revisa A.out
+
+Job Metrics:
+Job ID: 440459
+Cluster: rome
+User/Group: dagiraldo/dagiraldo
+State: FAILED (exit code 1)
+Nodes: 1
+Cores per node: 64
+CPU Utilized: 07:43:01
+CPU Efficiency: 94.78% of 08:08:32 core-walltime
+Job Wall-clock time: 00:07:38
+Memory Utilized: 122.01 GB
+Memory Efficiency: 101.67% of 120.00 GB (120.00 GB/node)
+The task which had the largest memory consumption differs by 101.11% from the average task max memory consumption
+[2026-11-28_10:59:46] lanzando A
+[2026-11-28_17:04:22] lanzando B
+[2026-11-28_23:14:36] lanzando C
+[2026-11-28_23:35:54] los tres SCF terminaron
+A.out:!    total energy              =   -8833.54058960 Ry
+B.out:!    total energy              =   -8541.12490984 Ry
+C.out:!    total energy              =    -292.34352282 Ry
+
+Job Metrics:
+Job ID: 446138
+Cluster: rome
+User/Group: dagiraldo/dagiraldo
+State: COMPLETED (exit code 0)
+Nodes: 2
+Cores per node: 64
+CPU Utilized: 64-22:15:44
+CPU Efficiency: 96.60% of 67-05:09:20 core-walltime
+Job Wall-clock time: 12:36:10
+Memory Utilized: 242.98 GB
+Memory Efficiency: 64.41% of 377.25 GB (188.62 GB/node)
+The task which had the largest memory consumption differs by 101.18% from the average task max memory consumption

@@ -1,0 +1,50 @@
+[2026-11-18_00:41:13] lanzando A
+[2026-11-18_00:48:01] ERROR: A no termino. Revisa A.out
+
+Job Metrics:
+Job ID: 440456
+Cluster: rome
+User/Group: dagiraldo/dagiraldo
+State: FAILED (exit code 1)
+Nodes: 1
+Cores per node: 64
+CPU Utilized: 06:51:24
+CPU Efficiency: 94.07% of 07:17:20 core-walltime
+Job Wall-clock time: 00:06:50
+Memory Utilized: 122.24 GB
+Memory Efficiency: 101.86% of 120.00 GB (120.00 GB/node)
+The task which had the largest memory consumption differs by 101.84% from the average task max memory consumption
+[2026-11-27_23:51:33] lanzando A
+[2026-11-28_04:29:02] ERROR: A no termino. Revisa A.out
+
+Job Metrics:
+Job ID: 446135
+Cluster: rome
+User/Group: dagiraldo/dagiraldo
+State: FAILED (exit code 1)
+Nodes: 2
+Cores per node: 64
+CPU Utilized: 23-21:07:33
+CPU Efficiency: 96.79% of 24-16:06:24 core-walltime
+Job Wall-clock time: 04:37:33
+Memory Utilized: 248.34 GB
+Memory Efficiency: 65.83% of 377.25 GB (188.62 GB/node)
+The task which had the largest memory consumption differs by 100.80% from the average task max memory consumption
+[2026-12-05_04:33:30] lanzando A
+[2026-12-05_09:41:44] lanzando B
+[2026-12-05_13:27:52] lanzando C
+[2026-12-05T17:14:20.475] error: *** JOB 446931 ON rome15 CANCELLED AT 2026-12-05T17:14:20 DUE to SIGNAL Terminated ***
+
+Job Metrics:
+Job ID: 446931
+Cluster: rome
+User/Group: dagiraldo/dagiraldo
+State: CANCELLED (exit code 0)
+Nodes: 4
+Cores per node: 64
+CPU Utilized: 54-15:20:47
+CPU Efficiency: 40.39% of 135-06:26:08 core-walltime
+Job Wall-clock time: 12:40:53
+Memory Utilized: 249.22 GB
+Memory Efficiency: 24.76% of 1006.64 GB (251.66 GB/node)
+The task which had the largest memory consumption differs by 100.45% from the average task max memory consumption
